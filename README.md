@@ -11,7 +11,7 @@
 
 ---
 
-## Table of contents
+## Table of Contents
 
 - [About this project](#about-this-project)
 - [Data sources](#data-sources)
@@ -24,15 +24,15 @@
 
 ---
 
-## About this project
+## About
 
 Can routinely collected property data provide a useful first-pass estimate of a home's **tax-assessed value**? This project uses **77,613 Zillow property records** from the Los Angeles area to compare three regression models, identify which property characteristics matter most, and see where the estimates break down. The target is assessed value, not sale price or an appraisal.
 
-## Data sources
+## Data Sources
 
 The course-provided Zillow Prize subset contains **77,613 records and 55 columns**. The target, `taxvaluedollarcnt`, is the total tax-assessed value in dollars. Inputs include finished living area, rooms, year built, building quality, and location.
 
-## Project structure
+## Project Structure
 
 ```text
 los-angeles-property-valuation/
@@ -56,7 +56,7 @@ los-angeles-property-valuation/
 
 ---
 
-## Key findings
+## Key Findings
 
 ![Held-out MAE: Gradient Boosting $167k, Linear Regression $201k, Random Forest $212k.](model-comparison.svg)
 
@@ -73,7 +73,7 @@ los-angeles-property-valuation/
 
 ---
 
-## How to run
+## Runbook
 
 From the repository root, install the Python dependencies and launch JupyterLab:
 
@@ -88,7 +88,7 @@ From the repository folder, open a notebook and **Restart Kernel and Run All Cel
 
 ## Notebook guide
 
-| File | Contents |
+| Files | Content |
 | --- | --- |
 | [01-exploratory-analysis.ipynb](01-exploratory-analysis.ipynb) | Data audit, visualizations, and exploratory preprocessing |
 | [02-model-training.ipynb](02-model-training.ipynb) | Modeling data preparation, feature engineering, tuning, and evaluation |
@@ -96,7 +96,7 @@ From the repository folder, open a notebook and **Restart Kernel and Run All Cel
 
 ---
 
-## Limitations and next steps
+## Feedback
 
 The original notebook fit some preprocessing before the train/test split and performed some feature selection outside the validation folds. The reported errors should not be treated as a fully independent estimate. Next, I would fit preprocessing and feature selection inside each fold, select the model before opening the final test set, and check performance on a geographic holdout and across value bands. The study does not establish performance on the upper tail excluded during cleaning.
 
