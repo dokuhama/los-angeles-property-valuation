@@ -98,13 +98,13 @@ From the repository folder, open a notebook and **Restart Kernel and Run All Cel
 
 ## Feedback
 
-**What the results show.** Random Forest had the lowest cross-validation MAE ($164,395), but Gradient Boosting had the lowest MAE on the reserved split ($167,013 vs. $212,292 for Random Forest). That reversal is a reason to recheck the evaluation, not proof that one model generalizes better. Some preprocessing used data before the train/test split, and some feature selection happened outside the validation folds, so the scores are not fully independent estimates.
+Random Forest had the lowest cross-validation MAE ($164,395), but Gradient Boosting performed better on the test split ($167,013 vs. $212,292). The reversal outlines re-evaluation using Gradient Boosting but doesn’t establishment better generalization. Some preprocessing was fit before the train/test split and some features were selected outside the cross-validation folds so neither evaluation was fully independent. I would repeat the comparison with preprocessing and feature selection fit within each training fold, then evaluate the selected model once on an untouched test set.
 
-**What I would improve.**
+**Improved Next Steps.**
 
-1. **Rebuild the evaluation before tuning again.** Set aside an untouched test set first. Fit imputation, clipping thresholds, and feature selection on the training portion of each cross-validation fold. Choose the model and its settings on validation results, then evaluate the chosen model once on the untouched test set.
-2. **Test on unfamiliar areas.** Reserve entire ZIP codes or spatial blocks and use a buffer around test areas if adjacent properties are otherwise split across training and test. Compare those results with a random split to see whether the model loses accuracy in new areas.
-3. **Show where the model misses.** In the filtered sample, MAE rose from $91,223 for properties assessed at $200K–$400K to $385,311 above $1M. Report sample counts, MAE, and signed errors by value band to distinguish larger errors from systematic over- or underprediction. Test the excluded top 1% separately before making any claims about that range.
+1. **Rebuild the evaluation before tuning again.** Set aside an untouched test set first. Fit imputation and feature selection on the training portion of each cross-validation fold. Choose the model and its settings on validation results then evaluate the chosen model once on the untouched test set.
+2. **Test on unfamiliar areas.** Reserve entire ZIP codes around test areas if adjacent properties are otherwise split across training and test. Compare those results with a random split to see whether the model loses accuracy in new areas.
+3. **Show where the model misses.** In the filtered sample, MAE rose from $91,223 for properties assessed at $200K–$400K to $385,311 above $1M. Report sample counts, MAE, and signed errors by value band to distinguish larger errors from systematic estimations. Test the excluded top 1% separately before making any claims about that range.
 
 ## Author
 
