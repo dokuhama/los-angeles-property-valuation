@@ -2,7 +2,7 @@
 
 **An end-to-end regression case study on 77,613 Zillow property records.** The project estimates residential **tax-assessed value**, not sale price, and compares how three models perform on the same held-out split.
 
-**By Derek Okuhama · Boston University DX603
+** Derek Okuhama · Boston University DX603
 
 [Results](#results) · [Workflow](#workflow) · [Run the analysis](#run-the-analysis) · [What I would change](#what-i-would-change)
 
