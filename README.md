@@ -102,4 +102,4 @@ The original notebook fit some preprocessing before the train/test split and per
 
 ## Author
 
-Derek Okuhama · Boston University DX603 (team project)
+Derek Okuhama · Boston University DX603
