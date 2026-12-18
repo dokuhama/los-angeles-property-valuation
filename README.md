@@ -30,7 +30,7 @@ Can routinely collected property data provide a useful estimate of a home's **ta
 
 ## Data Sources
 
-The course provided Zillow Prize subset contains **77,613 records and 55 columns**. The target, `taxvaluedollarcnt`, is the total tax-assessed value in dollars. Inputs included finished living area, rooms, year built, building quality, and location.
+The course provided Zillow Prize subset contains **77,613 records and 55 columns**. The target, `taxvaluedollarcnt`, is the total tax-assessed value in dollars. Inputs include finished living area, rooms, year built, building quality, and location.
 
 ## Project Structure
 
