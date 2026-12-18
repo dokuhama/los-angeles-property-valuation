@@ -98,7 +98,13 @@ From the repository folder, open a notebook and **Restart Kernel and Run All Cel
 
 ## Feedback
 
-The original notebook fit some preprocessing before the train/test split and performed some feature selection outside the validation folds. The reported errors should not be treated as a fully independent estimate. Next, I would fit preprocessing and feature selection inside each fold, select the model before opening the final test set, and check performance on a geographic holdout and across value bands. The study does not establish performance on the upper tail excluded during cleaning.
+**What the results show.** Random Forest had the lowest cross-validation MAE ($164,395), but Gradient Boosting had the lowest MAE on the reserved split ($167,013 vs. $212,292 for Random Forest). That reversal is a reason to recheck the evaluation, not proof that one model generalizes better. Some preprocessing used data before the train/test split, and some feature selection happened outside the validation folds, so the scores are not fully independent estimates.
+
+**What I would improve.**
+
+1. **Rebuild the evaluation before tuning again.** Set aside an untouched test set first. Fit imputation, clipping thresholds, and feature selection on the training portion of each cross-validation fold. Choose the model and its settings on validation results, then evaluate the chosen model once on the untouched test set.
+2. **Test on unfamiliar areas.** Reserve entire ZIP codes or spatial blocks and use a buffer around test areas if adjacent properties are otherwise split across training and test. Compare those results with a random split to see whether the model loses accuracy in new areas.
+3. **Show where the model misses.** In the filtered sample, MAE rose from $91,223 for properties assessed at $200K–$400K to $385,311 above $1M. Report sample counts, MAE, and signed errors by value band to distinguish larger errors from systematic over- or underprediction. Test the excluded top 1% separately before making any claims about that range.
 
 ## Author
 
