@@ -47,7 +47,7 @@ los-angeles-property-valuation/
 
 ## Methodology
 
-| Stage | What we did |
+| Stage | Performance |
 | --- | --- |
 | **Explore and clean** | Audited missingness, skew, and redundant fields. Removed identifiers and low-information variables, dropped rows without a target, excluded the top 1% of assessed values, and used median imputation and percentile clipping for predictors. Retained **76,802 records and 14 base predictors**. |
 | **Engineer and select features** | Tested property age, square footage per room, log-transformed lot size, and bathroom-to-bedroom ratio. Gradient boosting retained **9 of 17 candidates**, covering about **95% of cumulative model importance**. Property age and bathroom-to-bedroom ratio made the final set. |
