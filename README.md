@@ -26,7 +26,7 @@
 
 ## About
 
-Can routinely collected property data provide a useful first-pass estimate of a home's **tax-assessed value**? This project uses **77,613 Zillow property records** from the Los Angeles area to compare three regression models, identify which property characteristics matter most, and see where the estimates break down. The target is assessed value, not sale price or an appraisal.
+Can routinely collected property data provide a useful first-pass estimate of a home's **tax-assessed value**? This project uses **77,613 Zillow property records** from the Los Angeles area to compare three regression models, identifies which property characteristics matter most, and understands where estimates break down. The target is assessed property value, not sale price.
 
 ## Data Sources
 
