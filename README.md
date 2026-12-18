@@ -13,14 +13,14 @@
 
 ## Table of Contents
 
-- [About this project](#about-this-project)
-- [Data sources](#data-sources)
-- [Project structure](#project-structure)
+- [About](#about-this-project)
+- [Data Sources](#data-sources)
+- [Project Structure](#project-structure)
 - [Methodology](#methodology)
-- [Key findings](#key-findings)
-- [How to run](#how-to-run)
-- [Notebook guide](#notebook-guide)
-- [Limitations and next steps](#limitations-and-next-steps)
+- [Key Findings](#key-findings)
+- [Runbook](#how-to-run)
+- [Notebook Guide](#notebook-guide)
+- [Feedback](#feedback)
 
 ---
 
